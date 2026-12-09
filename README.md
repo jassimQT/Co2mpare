@@ -16,7 +16,7 @@ Les tâches sont suivies dans l'onglet **Issues** du dépôt. La répartition pe
 ## Les outils
 
 - **WordPress** : l'outil utilisé pour créer le site.
-- **Twenty Twenty-Four** : le thème parent qui sert de base.
+- **Twenty Twenty-Five** : le thème parent qui sert de base.
 - **Figma** : notre moodboard, maquette, charte graphique
 - **PHP, HTML et CSS**, puis JavaScript si nécessaire : les langages utilisés pour développer le site.
 - **Git** : conserve l'historique des modifications.
@@ -29,38 +29,55 @@ Co2mpare/
 ├── .gitignore
 ├── .github/
 │   └── pull_request_template.md
+├── docs/
+│   └── maquette-html/
 └── co2mpare/
     ├── style.css
     ├── functions.php
+    ├── theme.json
+    ├── inc/
+    │   ├── installation.php
+    │   ├── calcul.php
+    │   ├── api.php
+    │   ├── pages.php
+    │   ├── chargement.php
+    │   └── ecrans/
     ├── assets/
     │   ├── css/
-    │   │   └── .gitkeep
-    │   └── js/
-    │       └── .gitkeep
+    │   ├── js/
+    │   ├── fonts/
+    │   └── images/
     ├── templates/
-    │   └── .gitkeep
     └── parts/
-        └── .gitkeep
         
 
 README.md : présente le projet et l’équipe.
 .gitignore : indique les fichiers à ne pas partager.
-style.css : déclare le thème et contient vos styles.
-functions.php : charge les styles et accueillera vos fonctions.
-assets/ : fichiers CSS et JavaScript.
+style.css : déclare le thème (nom, thème parent, version).
+functions.php : charge les fichiers du dossier inc/.
+theme.json : couleurs, polices et tailles du thème.
+inc/installation.php : pages du site, type de contenu « trajet », réglages (Réglages → cO²mpare).
+inc/calcul.php : appels aux services externes (itinéraires, transports, Villo!, CO₂) et calcul des comparaisons.
+inc/api.php : routes utilisées par le JavaScript (/wp-json/co2mpare/v1/…).
+inc/pages.php : en-tête, pied de page et choix de l’écran à afficher.
+inc/ecrans/ : un fichier par écran (accueil, résultat, carte, compteur…).
+inc/chargement.php : feuilles de style et scripts.
+assets/ : CSS, JavaScript, polices et images.
 templates/ : mises en page complètes.
 parts/ : parties réutilisables, comme l’en-tête et le pied de page.
-.gitkeep : conserve les dossiers encore vides sur GitHub.
     
 ## Installer le thème dans WordPress
 
 1. Préparer une installation de WordPress pour les essais.
-2. Dans **Apparence → Thèmes → Ajouter un thème**, installer **Twenty Twenty-Four**.
+2. Dans **Apparence → Thèmes → Ajouter un thème**, installer **Twenty Twenty-Five**.
 3. Copier le dossier `co2mpare` du dépôt dans le dossier `wp-content/themes/` de cette installation.
-4. Dans **Apparence → Thèmes**, activer **cO²mpare**.
-5. Ouvrir le site pour vérifier qu'il s'affiche sans erreur.
+4. Dans **Réglages → Permaliens**, choisir **Titre de la publication** (les adresses comme `/pour-moi/` en ont besoin).
+5. Dans **Apparence → Thèmes**, activer **cO²mpare**. Les pages du site (Mon trajet, Pour moi, Tous ensemble…) sont créées automatiquement.
+6. Ouvrir le site pour vérifier qu'il s'affiche sans erreur.
 
-Le thème parent doit rester installé. Nous modifierons les fichiers de `co2mpare`, pas ceux de Twenty Twenty-Four. Au début, le site reprend l'apparence du parent. Le comparateur sera développé plus tard : il n'est pas demandé de le terminer pour ce devoir de préparation du dépôt.
+Le thème parent doit rester installé. Nous modifions les fichiers de `co2mpare`, pas ceux de Twenty Twenty-Five.
+
+Les prix (carburant, tickets STIB, SNCB, TEC, De Lijn) se règlent dans **Réglages → cO²mpare**. Ce sont des estimations à vérifier auprès des sources officielles.
 
 ## Travailler à deux sur GitHub
 
