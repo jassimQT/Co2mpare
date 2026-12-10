@@ -108,11 +108,20 @@ add_shortcode( 'co2mpare_visuel', function () {
 	if ( in_array( $ecran, array( 'recommandation', 'carte' ), true ) ) {
 		return '<div class="co2-fond co2-fond-carte" aria-hidden="true"><div id="co2-carte-fond" class="co2-carte"></div></div>';
 	}
-	$images = array( 'moi' => 'foret-brume.jpg', 'trajets' => 'foret-vue.jpg', 'bilan' => 'foret-vue.jpg' );
+	// Une image par section, comme sur la maquette Figma V2 (les autres pages gardent celle de l’accueil).
+	$images = array(
+		'resultat' => 'montagne-brume.jpg',   // Pour moi.
+		'detail'   => 'montagne-brume.jpg',
+		'compteur' => 'montagne-rochers.jpg', // Tous ensemble.
+		'moi'      => 'montagne-rochers.jpg',
+		'trajets'  => 'foret-vue.jpg',        // Mon suivi.
+		'bilan'    => 'foret-vue.jpg',
+	);
 	$alt    = array(
-		'foret-brume.jpg' => 'Forêt de sapins dans la brume.',
-		'foret-vue.jpg'   => 'Vue aérienne d’une forêt de conifères.',
-		'accueil.webp'    => 'Collines verdoyantes et plantations au milieu de la brume matinale.',
+		'montagne-brume.jpg'   => 'Montagne et forêt de sapins dans la brume.',
+		'montagne-rochers.jpg' => 'Versant rocheux couvert de sapins sous un ciel brumeux.',
+		'foret-vue.jpg'        => 'Vue aérienne d’une forêt de conifères.',
+		'accueil.webp'         => 'Collines verdoyantes et plantations au milieu de la brume matinale.',
 	);
 	$image  = $images[ $ecran ] ?? 'accueil.webp';
 	return '<div class="co2-fond">' . co2mpare_image( $image, $alt[ $image ], 'co2-fond-image' ) . '</div>';
