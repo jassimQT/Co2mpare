@@ -62,7 +62,8 @@ body { margin: 0; background: var(--encre); }
 .co2-fond-carte .leaflet-tile-pane { filter: sepia(.18) hue-rotate(95deg) saturate(.75) brightness(1.03); }
 .co2-fond-carte .leaflet-control-attribution { font-size: 10px; background: rgba(248, 249, 246, .7); }
 .co2-clair .co2-page { color: var(--encre); pointer-events: none; }
-.co2-clair .co2-page :is(.co2-zone-entete, .co2-zone-pied, .co2-panneau, .co2-controles-carte, .co2-cartes-modes > *, .co2-onglets, dialog, .co2-toast) { pointer-events: auto; }
+/* La carte de fond reçoit les clics : on peut la faire glisser, zoomer et cliquer sur les arrêts. */
+.co2-clair .co2-page :is(.co2-fond-carte, .co2-zone-entete, .co2-zone-pied, .co2-panneau, .co2-controles-carte, .co2-cartes-modes > *, .co2-onglets, dialog, .co2-toast) { pointer-events: auto; }
 
 /* Verre ------------------------------------------------------------------ */
 .co2-verre {
