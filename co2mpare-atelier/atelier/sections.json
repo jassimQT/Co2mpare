@@ -1,0 +1,369 @@
+{
+  "compteur": {
+    "title": "Compteur de la communauté",
+    "fields": {
+      "t1": "Notre impact collectif",
+      "t2": "Total de CO₂ évité par les trajets enregistrés",
+      "t3": "kg",
+      "t4": "de CO₂ évités",
+      "t5": "Concrètement, ça représente…",
+      "t6": "trajets",
+      "t7": "en voiture évités",
+      "t8": "Des économies qui s’accumulent chaque jour.",
+      "t9": "Progression de la communauté",
+      "t10": "Évolution sur les 6 derniers mois (kg de CO₂ évités)",
+      "t11": "Histogramme du CO₂ évité par mois"
+    }
+  },
+  "moi": {
+    "title": "Statistiques personnelles",
+    "fields": {
+      "t1": "Ma part",
+      "t2": "kg",
+      "t3": "de CO₂ évités",
+      "t4": "depuis ton inscription",
+      "t5": "en voiture évités (environ)",
+      "t6": "économisés",
+      "t7": "trajets verts ce mois",
+      "t8": "Comparaison",
+      "t9": "Ce mois-ci, toi face à la moyenne de la communauté."
+    }
+  },
+  "trajets": {
+    "title": "Trajets enregistrés et historique",
+    "fields": {
+      "t1": "Trajets enregistrés",
+      "t2": "Historique",
+      "t3": "Voir plus"
+    }
+  },
+  "bilan": {
+    "title": "Bilan CO₂ et objectif du mois",
+    "fields": {
+      "t1": "Sous économisés",
+      "t2": "CO₂ économisé",
+      "t3": "kg",
+      "t4": "Modifier mon objectif du mois",
+      "t5": "Par moyen de transport",
+      "t6": "Évolution mensuelle",
+      "t7": "CO₂ évité chaque mois",
+      "t8": "Mon objectif du mois",
+      "t9": "Combien de kg de CO₂ veux-tu éviter ce mois-ci ?",
+      "t10": "Objectif en kg",
+      "t11": "Annuler",
+      "t12": "Enregistrer"
+    }
+  },
+  "recommandation-itineraire": {
+    "title": "Trajet et recommandation",
+    "fields": {
+      "t1": "Chargement du trajet…",
+      "t2": "Modifier mon trajet",
+      "t3": "Enregistrer"
+    }
+  },
+  "recommandation-carte": {
+    "title": "Commandes de la carte",
+    "fields": {
+      "t1": "Zoomer",
+      "t2": "Dézoomer",
+      "t3": "Me localiser"
+    }
+  },
+  "recommandation-cartes": {
+    "title": "Cartes des modes de transport",
+    "fields": {
+      "t1": "Temps",
+      "t2": "Coût",
+      "t3": "CO₂"
+    }
+  },
+  "recommandation-dialogue": {
+    "title": "Fenêtre de modification du trajet",
+    "fields": {
+      "t1": "Modifier mon trajet",
+      "t2": "Fermer",
+      "depart": "Point de départ",
+      "arrivee": "Arrivée",
+      "comparer": "Comparer",
+      "voiture": "Voiture",
+      "velo": "Vélo",
+      "transports": "Transports"
+    },
+    "labels": {
+      "depart": "Point de départ",
+      "arrivee": "Arrivée",
+      "comparer": "Comparer",
+      "voiture": "Voiture",
+      "velo": "Vélo",
+      "transports": "Transports"
+    }
+  },
+  "detail-trajet": {
+    "title": "Itinéraire et choix du mode",
+    "fields": {
+      "t1": "Détail de l’itinéraire",
+      "t2": "Chargement du trajet…",
+      "t3": "Mode affiché",
+      "t4": "Transports",
+      "t5": "Vélo",
+      "t6": "Combiné",
+      "t7": "Voiture"
+    }
+  },
+  "detail-etapes": {
+    "title": "Étapes et chiffres du trajet",
+    "fields": {}
+  },
+  "detail-actions": {
+    "title": "Boutons Enregistrer et Voir sur la carte",
+    "fields": {
+      "t1": "Enregistrer ce trajet"
+    }
+  },
+  "questions": {
+    "title": "Questionnaire de mobilité",
+    "fields": {
+      "t1": "Ce questionnaire a besoin de JavaScript.",
+      "motif_q": "Pour quel trajet veux-tu une recommandation ?",
+      "motif_aide": "On adapte les conseils à ton quotidien.",
+      "motif_ecole_nom": "Domicile – école",
+      "motif_ecole_aide": "Cours, université, stage",
+      "motif_travail_nom": "Domicile – travail",
+      "motif_travail_aide": "Job étudiant ou emploi",
+      "motif_loisirs_nom": "Loisirs",
+      "motif_loisirs_aide": "Sport, sorties, visites",
+      "distance_q": "Quelle distance parcours-tu habituellement ?",
+      "distance_aide": "Pense à ton trajet domicile–école ou domicile–travail, en aller simple.",
+      "distance_moins3_nom": "Moins de 3 km",
+      "distance_moins3_aide": "Un trajet de proximité",
+      "distance_3a8_nom": "Entre 3 et 8 km",
+      "distance_3a8_aide": "Un trajet court",
+      "distance_8a15_nom": "Entre 8 et 15 km",
+      "distance_8a15_aide": "Un trajet moyen",
+      "distance_plus15_nom": "Plus de 15 km",
+      "distance_plus15_aide": "Un trajet plus long",
+      "actuel_q": "Comment te déplaces-tu aujourd’hui ?",
+      "actuel_aide": "Ton mode principal, la plupart du temps.",
+      "actuel_voiture_nom": "En voiture",
+      "actuel_voiture_aide": "Seul·e ou en covoiturage",
+      "actuel_transports_nom": "En transports en commun",
+      "actuel_transports_aide": "Bus, tram, métro, train",
+      "actuel_velo_nom": "À vélo",
+      "actuel_velo_aide": "Perso ou partagé",
+      "actuel_pied_nom": "À pied",
+      "actuel_pied_aide": "La marche avant tout",
+      "priorite_q": "Qu’est-ce qui compte le plus pour toi ?",
+      "priorite_aide": "Choisis ce qui pèse le plus dans ta décision.",
+      "priorite_temps_nom": "Gagner du temps",
+      "priorite_temps_aide": "Arriver vite",
+      "priorite_cout_nom": "Dépenser moins",
+      "priorite_cout_aide": "Un budget serré",
+      "priorite_co2_nom": "Réduire mon impact",
+      "priorite_co2_aide": "Moins de CO₂",
+      "priorite_confort_nom": "Le confort",
+      "priorite_confort_aide": "Être assis·e, au sec",
+      "velo_q": "As-tu accès à un vélo ?",
+      "velo_aide": "Un vélo à toi, ou un abonnement de vélo partagé.",
+      "velo_perso_nom": "Oui, un vélo perso",
+      "velo_perso_aide": "Classique ou électrique",
+      "velo_villo_nom": "Abonnement Villo!",
+      "velo_villo_aide": "Ou prêt·e à en prendre un",
+      "velo_non_nom": "Non",
+      "velo_non_aide": "Pas de vélo pour l’instant",
+      "effort_q": "Pédaler une vingtaine de minutes, ça te va ?",
+      "effort_aide": "Il n’y a pas de mauvaise réponse.",
+      "effort_oui_nom": "Sans problème",
+      "effort_oui_aide": "J’aime bouger",
+      "effort_parfois_nom": "Parfois",
+      "effort_parfois_aide": "Quand il fait beau",
+      "effort_non_nom": "Je préfère éviter",
+      "effort_non_aide": "Effort physique limité",
+      "arret_q": "As-tu un arrêt de transport à moins de 10 minutes à pied ?",
+      "arret_aide": "Métro, tram, bus ou gare, près de chez toi.",
+      "arret_oui_nom": "Oui",
+      "arret_oui_aide": "Un arrêt tout proche",
+      "arret_loin_nom": "Pas vraiment",
+      "arret_loin_aide": "L’arrêt le plus proche est loin",
+      "arret_nsp_nom": "Je ne sais pas",
+      "arret_nsp_aide": "On vérifiera avec ton trajet",
+      "contrainte_q": "As-tu une contrainte particulière ?",
+      "contrainte_aide": "Elle peut changer le mode le plus adapté.",
+      "contrainte_aucune_nom": "Aucune",
+      "contrainte_aucune_aide": "Je suis flexible",
+      "contrainte_charge_nom": "Je transporte des affaires",
+      "contrainte_charge_aide": "Sac lourd, matériel, courses",
+      "contrainte_horaires_nom": "Horaires décalés",
+      "contrainte_horaires_aide": "Tôt le matin ou tard le soir",
+      "contrainte_accompagne_nom": "J’accompagne quelqu’un",
+      "contrainte_accompagne_aide": "Enfant, frère ou sœur…"
+    },
+    "labels": {
+      "motif_q": "Question · motif",
+      "motif_aide": "Précision · motif",
+      "motif_ecole_nom": "Réponse · motif",
+      "motif_ecole_aide": "Précision de la réponse · motif",
+      "motif_travail_nom": "Réponse · motif",
+      "motif_travail_aide": "Précision de la réponse · motif",
+      "motif_loisirs_nom": "Réponse · motif",
+      "motif_loisirs_aide": "Précision de la réponse · motif",
+      "distance_q": "Question · distance",
+      "distance_aide": "Précision · distance",
+      "distance_moins3_nom": "Réponse · distance",
+      "distance_moins3_aide": "Précision de la réponse · distance",
+      "distance_3a8_nom": "Réponse · distance",
+      "distance_3a8_aide": "Précision de la réponse · distance",
+      "distance_8a15_nom": "Réponse · distance",
+      "distance_8a15_aide": "Précision de la réponse · distance",
+      "distance_plus15_nom": "Réponse · distance",
+      "distance_plus15_aide": "Précision de la réponse · distance",
+      "actuel_q": "Question · actuel",
+      "actuel_aide": "Précision · actuel",
+      "actuel_voiture_nom": "Réponse · actuel",
+      "actuel_voiture_aide": "Précision de la réponse · actuel",
+      "actuel_transports_nom": "Réponse · actuel",
+      "actuel_transports_aide": "Précision de la réponse · actuel",
+      "actuel_velo_nom": "Réponse · actuel",
+      "actuel_velo_aide": "Précision de la réponse · actuel",
+      "actuel_pied_nom": "Réponse · actuel",
+      "actuel_pied_aide": "Précision de la réponse · actuel",
+      "priorite_q": "Question · priorite",
+      "priorite_aide": "Précision · priorite",
+      "priorite_temps_nom": "Réponse · priorite",
+      "priorite_temps_aide": "Précision de la réponse · priorite",
+      "priorite_cout_nom": "Réponse · priorite",
+      "priorite_cout_aide": "Précision de la réponse · priorite",
+      "priorite_co2_nom": "Réponse · priorite",
+      "priorite_co2_aide": "Précision de la réponse · priorite",
+      "priorite_confort_nom": "Réponse · priorite",
+      "priorite_confort_aide": "Précision de la réponse · priorite",
+      "velo_q": "Question · velo",
+      "velo_aide": "Précision · velo",
+      "velo_perso_nom": "Réponse · velo",
+      "velo_perso_aide": "Précision de la réponse · velo",
+      "velo_villo_nom": "Réponse · velo",
+      "velo_villo_aide": "Précision de la réponse · velo",
+      "velo_non_nom": "Réponse · velo",
+      "velo_non_aide": "Précision de la réponse · velo",
+      "effort_q": "Question · effort",
+      "effort_aide": "Précision · effort",
+      "effort_oui_nom": "Réponse · effort",
+      "effort_oui_aide": "Précision de la réponse · effort",
+      "effort_parfois_nom": "Réponse · effort",
+      "effort_parfois_aide": "Précision de la réponse · effort",
+      "effort_non_nom": "Réponse · effort",
+      "effort_non_aide": "Précision de la réponse · effort",
+      "arret_q": "Question · arret",
+      "arret_aide": "Précision · arret",
+      "arret_oui_nom": "Réponse · arret",
+      "arret_oui_aide": "Précision de la réponse · arret",
+      "arret_loin_nom": "Réponse · arret",
+      "arret_loin_aide": "Précision de la réponse · arret",
+      "arret_nsp_nom": "Réponse · arret",
+      "arret_nsp_aide": "Précision de la réponse · arret",
+      "contrainte_q": "Question · contrainte",
+      "contrainte_aide": "Précision · contrainte",
+      "contrainte_aucune_nom": "Réponse · contrainte",
+      "contrainte_aucune_aide": "Précision de la réponse · contrainte",
+      "contrainte_charge_nom": "Réponse · contrainte",
+      "contrainte_charge_aide": "Précision de la réponse · contrainte",
+      "contrainte_horaires_nom": "Réponse · contrainte",
+      "contrainte_horaires_aide": "Précision de la réponse · contrainte",
+      "contrainte_accompagne_nom": "Réponse · contrainte",
+      "contrainte_accompagne_aide": "Précision de la réponse · contrainte"
+    }
+  },
+  "connexion-connecte": {
+    "title": "Message et liens de la session connectée",
+    "fields": {
+      "t1": "Bonjour",
+      "t2": "Tu es connecté·e."
+    }
+  },
+  "connexion-formulaire": {
+    "title": "Formulaire connexion",
+    "fields": {
+      "t1": "Nom d’utilisateur ou e-mail",
+      "t2": "Mot de passe",
+      "t3": "Rester connecté·e",
+      "t4": "Se connecter"
+    }
+  },
+  "inscription-connecte": {
+    "title": "Message et liens de la session connectée",
+    "fields": {
+      "t1": "Tu as déjà un compte",
+      "t2": "Tu es connecté·e en tant que"
+    }
+  },
+  "inscription-formulaire": {
+    "title": "Formulaire inscription",
+    "fields": {
+      "t1": "Nom d’utilisateur",
+      "t2": "Adresse e-mail",
+      "t3": "e-mail@exemple.be",
+      "t4": "Mot de passe",
+      "t5": "Confirmer le mot de passe",
+      "t6": "Créer un compte"
+    }
+  },
+  "reseaux-partage": {
+    "title": "Boutons et liens de partage",
+    "fields": {
+      "t1": "Partager",
+      "t2": "Copier le lien"
+    }
+  },
+  "formulaire": {
+    "title": "Formulaire de trajet",
+    "fields": {
+      "depart": "Point de départ",
+      "arrivee": "Arrivée",
+      "comparer": "Comparer",
+      "voiture": "Voiture",
+      "velo": "Vélo",
+      "transports": "Transports"
+    },
+    "labels": {
+      "depart": "Point de départ",
+      "arrivee": "Arrivée",
+      "comparer": "Comparer",
+      "voiture": "Voiture",
+      "velo": "Vélo",
+      "transports": "Transports"
+    }
+  },
+  "resultat-entete": {
+    "title": "Départ et modification du trajet",
+    "fields": {
+      "t1": "Chargement du trajet…",
+      "t2": "Partir à",
+      "t3": "Heure de départ",
+      "t4": "Aller simple",
+      "t5": "Modifier le trajet"
+    }
+  },
+  "resultat-cartes": {
+    "title": "Cartes des quatre transports",
+    "fields": {
+      "detail": "Voir le détail",
+      "temps": "Temps",
+      "cout": "Coût",
+      "co2": "CO₂",
+      "voiture": "Voiture personnelle",
+      "velo": "Vélo / Villo!",
+      "transports": "Transports en commun",
+      "combine": "Option combinée"
+    },
+    "labels": {
+      "detail": "Voir le détail",
+      "temps": "Temps",
+      "cout": "Coût",
+      "co2": "CO₂",
+      "voiture": "Titre de la carte · Voiture personnelle",
+      "velo": "Titre de la carte · Vélo / Villo!",
+      "transports": "Titre de la carte · Transports en commun",
+      "combine": "Titre de la carte · Option combinée"
+    }
+  }
+}

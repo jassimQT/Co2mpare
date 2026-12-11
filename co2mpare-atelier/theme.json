@@ -1,0 +1,241 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        {
+          "slug": "principale",
+          "name": "Principale",
+          "color": "#143e37"
+        },
+        {
+          "slug": "fond",
+          "name": "Fond",
+          "color": "#f8f9f6"
+        },
+        {
+          "slug": "indicateur-favorable",
+          "name": "Indicateur favorable",
+          "color": "#00d8a2"
+        },
+        {
+          "slug": "indicateur-attention",
+          "name": "Indicateur attention",
+          "color": "#f0a35e"
+        },
+        {
+          "slug": "texte-secondaire",
+          "name": "Texte secondaire",
+          "color": "#e1e8e3"
+        }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "slug": "interface",
+          "name": "Inter",
+          "fontFamily": "\"Inter\", sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Inter",
+              "fontWeight": "400 700",
+              "fontStyle": "normal",
+              "src": [
+                "file:./assets/fonts/inter.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "titres",
+          "name": "Poltawski Nowy",
+          "fontFamily": "\"Poltawski Nowy\", serif",
+          "fontFace": [
+            {
+              "fontFamily": "Poltawski Nowy",
+              "fontWeight": "700",
+              "fontStyle": "normal",
+              "src": [
+                "file:./assets/fonts/poltawski-nowy.woff2"
+              ]
+            }
+          ]
+        }
+      ],
+      "fontSizes": [
+        {
+          "slug": "compact",
+          "name": "Compact",
+          "size": "14px"
+        },
+        {
+          "slug": "courant",
+          "name": "Courant",
+          "size": "16px"
+        },
+        {
+          "slug": "marque",
+          "name": "Marque",
+          "size": "24px"
+        },
+        {
+          "slug": "intertitre",
+          "name": "Intertitre",
+          "size": "36px"
+        },
+        {
+          "slug": "titre",
+          "name": "Titre",
+          "size": "48px"
+        }
+      ],
+      "fluid": false
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        {
+          "slug": "serre",
+          "name": "Serre",
+          "size": "6px"
+        },
+        {
+          "slug": "focus",
+          "name": "Focus",
+          "size": "3px"
+        },
+        {
+          "slug": "fin",
+          "name": "Fin",
+          "size": "8px"
+        },
+        {
+          "slug": "interieur",
+          "name": "Interieur",
+          "size": "10px"
+        },
+        {
+          "slug": "controle",
+          "name": "Controle",
+          "size": "12px"
+        },
+        {
+          "slug": "panneau",
+          "name": "Panneau",
+          "size": "14px"
+        },
+        {
+          "slug": "page",
+          "name": "Page",
+          "size": "16px"
+        },
+        {
+          "slug": "carte",
+          "name": "Carte",
+          "size": "18px"
+        },
+        {
+          "slug": "section",
+          "name": "Section",
+          "size": "24px"
+        },
+        {
+          "slug": "ouverture",
+          "name": "Ouverture",
+          "size": "32px"
+        }
+      ]
+    },
+    "custom": {
+      "radius": {
+        "card": "12px",
+        "field": "16px",
+        "panel": "24px",
+        "pill": "9999px"
+      },
+      "measure": {
+        "bar": "45px",
+        "field": "52px",
+        "form": "936px",
+        "intro": "620px",
+        "tab": "145px",
+        "icon": "20px",
+        "frame": "832px",
+        "mobileFrame": "874px",
+        "blur": "15px",
+        "hairline": "1px",
+        "mobileTabs": "260px",
+        "resultFrame": "903px",
+        "resultMobileFrame": "2266px",
+        "resultMobileTitle": "300px",
+        "gaugeFill": "75%"
+      },
+      "motion": {
+        "fast": "160ms",
+        "lift": "-2px"
+      },
+      "line": {
+        "tight": 1.2,
+        "title": 1.3,
+        "body": 1.5
+      },
+      "opacity": {
+        "surface": "40%",
+        "champ": "20%",
+        "bordure": "45%",
+        "action": "60%",
+        "pastille": "18%",
+        "option": "8%",
+        "filtre": 0.18
+      }
+    },
+    "layout": {
+      "contentSize": "100%",
+      "wideSize": "100%"
+    },
+    "useRootPaddingAwareAlignments": false
+  },
+  "styles": {
+    "color": {
+      "background": "#143e37",
+      "text": "#f8f9f6"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|interface",
+      "fontSize": "var:preset|font-size|courant"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|titres",
+          "fontWeight": "700"
+        }
+      }
+    },
+    "spacing": {
+      "padding": {
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0"
+      },
+      "blockGap": "0"
+    }
+  },
+  "templateParts": [
+    {
+      "name": "co2mpare-header",
+      "title": "En-tête cO²mpare",
+      "area": "header"
+    },
+    {
+      "name": "co2mpare-footer",
+      "title": "Pied de page cO²mpare",
+      "area": "footer"
+    }
+  ]
+}
