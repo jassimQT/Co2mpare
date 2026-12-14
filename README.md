@@ -1,112 +1,55 @@
-# Bonjour c'est moi Michal
-
 # cO²mpare
 
-cO²mpare est un projet de site qui permettra de comparer des trajets selon leur prix, leur durée et leurs émissions de CO₂.
+cO²mpare compare les trajets en voiture, à vélo et en transports en commun selon leur durée, leur coût et leurs émissions de CO₂. Le site utilise WordPress et le thème parent Twenty Twenty-Five.
 
-## Notre équipe
+## Équipe et branches
 
-| Membre | Compte GitHub | Role |
-| --- | --- | --- |
-| Jassim | [jassimQT](https://github.com/jassimQT) | web developper - optimisation du site web - executeur |
-| Michal | [michal0612](https://github.com/michal0612) | ux-ui designer - graphique designer - chef de projet |
-
-Les tâches sont suivies dans l'onglet **Issues** du dépôt. La répartition peut évoluer.
-
-## Les outils
-
-- **WordPress** : l'outil utilisé pour créer le site.
-- **Twenty Twenty-Five** : le thème parent qui sert de base.
-- **Figma** : notre moodboard, maquette, charte graphique
-- **PHP, HTML et CSS**, puis JavaScript si nécessaire : les langages utilisés pour développer le site.
-- **Git** : conserve l'historique des modifications.
-- **GitHub** : permet de partager les fichiers, les tâches et les modifications de l'équipe.
+| Branche | Utilisation |
+| --- | --- |
+| [`main`](https://github.com/jassimQT/Co2mpare/tree/main) | Version commune du projet |
+| [`jassim/travail`](https://github.com/jassimQT/Co2mpare/tree/jassim/travail) | [Jassim](https://github.com/jassimQT) · développement web et optimisation |
+| [`michal/travail`](https://github.com/jassimQT/Co2mpare/tree/michal/travail) | [Michal](https://github.com/michal0612) · UX/UI, design graphique et suivi du projet |
 
 ## Arborescence
 
-Co2mpare/
-├── README.md
-├── .gitignore
-├── .github/
-│   └── pull_request_template.md
-├── docs/
-│   └── maquette-html/
-└── co2mpare/
-    ├── style.css
-    ├── functions.php
-    ├── theme.json
-    ├── inc/
-    │   ├── installation.php
-    │   ├── calcul.php
-    │   ├── api.php
-    │   ├── pages.php
-    │   ├── chargement.php
-    │   └── ecrans/
-    ├── assets/
-    │   ├── css/
-    │   ├── js/
-    │   ├── fonts/
-    │   └── images/
-    ├── templates/
-    └── parts/
-        
+| Dossier ou fichier | Contenu |
+| --- | --- |
+| [`co2mpare-atelier/`](co2mpare-atelier/) | Thème enfant **Co2mpare Atelier**, utilisé dans le site LocalWP de travail |
+| [`co2mpare/`](co2mpare/) | Thème enfant **cO²mpare**, version précédente conservée pour les installations qui l’utilisent |
+| [`docs/maquette-html/`](docs/maquette-html/) | Maquette HTML de référence |
+| [`.github/`](.github/) | Modèle des demandes de fusion (pull requests) |
+| [`.gitignore`](.gitignore) | Règles d’exclusion des fichiers locaux, sauvegardes et archives |
 
-README.md : présente le projet et l’équipe.
-.gitignore : indique les fichiers à ne pas partager.
-style.css : déclare le thème (nom, thème parent, version).
-functions.php : charge les fichiers du dossier inc/.
-theme.json : couleurs, polices et tailles du thème.
-inc/installation.php : pages du site, type de contenu « trajet », réglages (Réglages → cO²mpare).
-inc/calcul.php : appels aux services externes (itinéraires, transports, Villo!, CO₂) et calcul des comparaisons.
-inc/api.php : routes utilisées par le JavaScript (/wp-json/co2mpare/v1/…).
-inc/pages.php : en-tête, pied de page et choix de l’écran à afficher.
-inc/ecrans/ : un fichier par écran (accueil, résultat, carte, compteur…).
-inc/chargement.php : feuilles de style et scripts.
-assets/ : CSS, JavaScript, polices et images.
-templates/ : mises en page complètes.
-parts/ : parties réutilisables, comme l’en-tête et le pied de page.
-    
-## Installer le thème dans WordPress
+### Où modifier le thème Atelier
 
-1. Préparer une installation de WordPress pour les essais.
-2. Dans **Apparence → Thèmes → Ajouter un thème**, installer **Twenty Twenty-Five**.
-3. Copier le dossier `co2mpare` du dépôt dans le dossier `wp-content/themes/` de cette installation.
-4. Dans **Réglages → Permaliens**, choisir **Titre de la publication** (les adresses comme `/pour-moi/` en ont besoin).
-5. Dans **Apparence → Thèmes**, activer **cO²mpare**. Les pages du site (Mon trajet, Pour moi, Tous ensemble…) sont créées automatiquement.
-6. Ouvrir le site pour vérifier qu'il s'affiche sans erreur.
+| Fichier ou dossier | À quoi il sert |
+| --- | --- |
+| [`style.css`](co2mpare-atelier/style.css), [`functions.php`](co2mpare-atelier/functions.php) et [`theme.json`](co2mpare-atelier/theme.json) | Déclaration du thème enfant, chargement du code et réglages du design |
+| [`assets/`](co2mpare-atelier/assets/) | CSS, JavaScript, polices et images |
+| [`atelier/pages/`](co2mpare-atelier/atelier/pages/) et [`atelier/sections/`](co2mpare-atelier/atelier/sections/) | Contenus de départ et sections interactives utilisées dans WordPress |
+| [`templates/`](co2mpare-atelier/templates/) et [`parts/`](co2mpare-atelier/parts/) | Modèles des pages, en-tête et pied de page |
+| [`inc/`](co2mpare-atelier/inc/) | Installation, choix des écrans, calculs de trajet et API WordPress |
 
-Le thème parent doit rester installé. Nous modifions les fichiers de `co2mpare`, pas ceux de Twenty Twenty-Five.
+Les maquettes et la charte graphique sont préparées dans Figma. Le thème combine PHP, HTML, CSS et JavaScript.
 
-Les prix (carburant, tickets STIB, SNCB, TEC, De Lijn) se règlent dans **Réglages → cO²mpare**. Ce sont des estimations à vérifier auprès des sources officielles.
+## Reprendre le site dans LocalWP
+
+**Pour récupérer la version actuelle avec ses pages Gutenberg, ses extensions et ses réglages**, demander l’export complet du site **Co2mpare Atelier** au binôme, puis glisser le ZIP dans LocalWP. Partager cette archive en privé, car elle peut contenir des comptes WordPress et des clés API. Vérifier la clé Geoapify dans **Réglages → cO²mpare**, puis tester une recherche d’adresse et une comparaison de trajet.
+
+**Pour installer uniquement le thème sur un WordPress de test** :
+
+1. Installer **Twenty Twenty-Five** dans **Apparence → Thèmes**.
+2. Copier `co2mpare-atelier/` dans le dossier `wp-content/themes/` de l’installation WordPress.
+3. Activer **Co2mpare Atelier** dans **Apparence → Thèmes**.
+4. Choisir **Titre de la publication** dans **Réglages → Permaliens**.
+5. Ouvrir le site, vérifier les pages et configurer Geoapify dans **Réglages → cO²mpare** si nécessaire. Les paramètres de prix sont accessibles dans le même écran.
 
 ## Travailler à deux sur GitHub
 
-- Une **issue** est une fiche qui décrit une tâche.
-- Une **branche** est un espace pour préparer des modifications sans changer immédiatement la version commune.
-- La branche **main** contient la version commune du projet.
-- Un **commit** est un enregistrement des modifications, accompagné d'un court message.
-- Une **pull request**, ou **PR**, est une demande pour intégrer une branche dans `main`.
-- **Fusionner** une PR signifie intégrer ses modifications dans `main`.
+1. Choisir une tâche dans les [Issues](https://github.com/jassimQT/Co2mpare/issues) et la déplacer dans **En cours** sur le [tableau de suivi](https://github.com/users/jassimQT/projects/1).
+2. Partir de sa branche de travail et la mettre à jour avec `main` avant de commencer. Pour isoler une tâche, créer une branche dédiée, par exemple `feature/ameliorer-carte`.
+3. Faire des commits avec un message court et clair en français.
+4. Ouvrir une pull request vers `main` et placer la tâche dans **À vérifier**. L’autre membre relit les changements avant leur intégration.
+5. Après la fusion, passer la tâche dans **Terminé** et mettre les branches de travail à jour.
 
-## Le tableau de suivi
-
-Le [tableau de suivi GitHub Projects](https://github.com/users/jassimQT/projects/1) organise les issues en quatre colonnes :
-
-| Colonne | Signification |
-| --- | --- |
-| À faire | La tâche n'a pas encore commencé |
-| En cours | Un membre travaille dessus |
-| À vérifier | Les modifications attendent une vérification |
-| Terminé | La tâche est finie et ses modifications sont intégrées |
-
-Les **labels** sont des étiquettes pour classer les tâches. Nous utilisons les étiquettes existantes : `documentation` pour les explications, `enhancement` pour les améliorations et `bug` pour les problèmes.
-
-Conventions
-Ne pas travailler directement dans main.
-Une tâche = une issue et une branche feature/nom-de-la-tache.
-Noms des branches en minuscules, sans espace ni accent.
-Messages de commits explicites en français, par exemple Ajout de la section presentation.
-Ouvrir une pull request vers main, avec une description des changements et des vérifications.
-L’autre membre relit et approuve avant la fusion. L’auteur ne valide pas lui-même sa PR.
-
-L'activation du thème dans une installation WordPress reste à tester.
+Utiliser les étiquettes `documentation`, `enhancement` et `bug` pour retrouver les tâches par type.
