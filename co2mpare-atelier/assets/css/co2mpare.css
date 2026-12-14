@@ -12,6 +12,7 @@
 	--verre-fort: rgba(248, 249, 246, .3);
 	--bord: rgba(248, 249, 246, .5);
 	--verre-clair: rgba(248, 249, 246, .78);
+	--blanc: rgba(248, 249, 246, .4); /* #F8F9F6 à 40 % d’opacité */
 	--flou: blur(15px);
 	--rayon: 12px;
 	--rayon-champ: 16px;
@@ -476,11 +477,11 @@ body { margin: 0; background: var(--encre); }
 .co2-invitation h2 { font-family: var(--titres); font-size: 28px; }
 
 /* Pages de texte ------------------------------------------------------------------ */
-.co2-texte { width: min(100%, 860px); margin: 0 auto; padding: 28px 32px; display: grid; gap: 14px; background: rgba(20, 62, 55, .55); }
+.co2-texte { width: min(100%, 860px); margin: 0 auto; padding: 28px 32px; display: grid; gap: 14px; background: var(--blanc); }
 .co2-texte h2 { margin-top: 10px; }
 .co2-texte ul { padding-left: 20px; display: grid; gap: 6px; }
 .co2-accordeon { display: grid; gap: 10px; }
-.co2-accordeon details { border: 1px solid var(--bord); border-radius: var(--rayon); padding: 12px 16px; background: rgba(248, 249, 246, .08); }
+.co2-accordeon details { border: 0; border-radius: 16px; padding: 14px 16px; background: var(--blanc); }
 .co2-accordeon summary { cursor: pointer; font-weight: 600; }
 .co2-accordeon p { margin-top: 10px; }
 .co2-liens-partage { list-style: none; display: flex !important; flex-wrap: wrap; gap: 8px; padding: 0 !important; }
