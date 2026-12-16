@@ -21,9 +21,15 @@ add_filter( 'pre_render_block', function ( $rendu, $bloc ) {
  * ---------------------------------------------------------------------- */
 
 function co2mpare_image( $fichier, $alt = '', $classe = '' ) {
+	// Version WebP allégée de la médiathèque si elle existe, sinon l'image du thème.
+	$url_image = get_theme_file_uri( '/assets/images/' . $fichier );
+	$webp      = '/uploads/2026/12/' . preg_replace( '/\.jpg$/', '.webp', $fichier );
+	if ( '.jpg' === substr( $fichier, -4 ) && file_exists( WP_CONTENT_DIR . $webp ) ) {
+		$url_image = content_url( $webp );
+	}
 	return sprintf(
 		'<img src="%s" alt="%s" class="%s"%s>',
-		esc_url( get_theme_file_uri( '/assets/images/' . $fichier ) ),
+		esc_url( $url_image ),
 		esc_attr( $alt ),
 		esc_attr( $classe ),
 		'' === $alt ? ' aria-hidden="true"' : ''
