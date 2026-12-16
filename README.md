@@ -2,6 +2,8 @@
 
 cO²mpare compare les trajets en voiture, à vélo et en transports en commun selon leur durée, leur coût et leurs émissions de CO₂. Le site utilise WordPress et le thème parent Twenty Twenty-Five.
 
+**Site en ligne :** https://co2mpare.emu.isfsc.be
+
 ## Équipe et branches
 
 | Branche | Utilisation |
