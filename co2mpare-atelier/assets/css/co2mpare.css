@@ -477,17 +477,17 @@ body { margin: 0; background: var(--encre); }
 .co2-invitation h2 { font-family: var(--titres); font-size: 28px; }
 
 /* Pages de texte ------------------------------------------------------------------ */
-.co2-texte { width: min(100%, 860px); margin: 0 auto; padding: 28px 32px; display: grid; gap: 14px; background: var(--blanc); }
+.co2-texte { width: min(100%, 860px); margin: 0 auto; padding: 28px 32px; display: grid; gap: 14px; background: var(--verre); }
 .co2-texte h2 { margin-top: 10px; }
 .co2-texte ul { padding-left: 20px; display: grid; gap: 6px; }
 .co2-accordeon { display: grid; gap: 10px; }
-.co2-accordeon details { border: 0; border-radius: 16px; padding: 14px 16px; background: var(--blanc); }
+.co2-accordeon details { border: 0; border-radius: 16px; padding: 14px 16px; background: var(--verre); }
 .co2-accordeon summary { cursor: pointer; font-weight: 600; }
 .co2-accordeon p { margin-top: 10px; }
 .co2-liens-partage { list-style: none; display: flex !important; flex-wrap: wrap; gap: 8px; padding: 0 !important; }
 
 /* Dialogues et notifications --------------------------------------------------------- */
-.co2-dialogue { width: min(calc(100% - 32px), 980px); padding: 20px; border: 0; border-radius: var(--rayon-panneau); background: rgba(20, 62, 55, .92); color: var(--papier); box-shadow: 0 20px 60px rgba(0, 0, 0, .35); }
+.co2-dialogue { width: min(calc(100% - 32px), 980px); padding: 20px; border: 0; border-radius: var(--rayon-panneau); background: var(--encre); color: var(--papier); box-shadow: 0 20px 60px rgba(0, 0, 0, .35); }
 .co2-dialogue::backdrop { background: rgba(0, 0, 0, .35); backdrop-filter: blur(3px); }
 .co2-dialogue .co2-bouton-plein { background: var(--papier); color: var(--encre); }
 .co2-dialogue .co2-bouton-plein:hover { background: #fff; }
@@ -515,6 +515,7 @@ body { margin: 0; background: var(--encre); }
 	.co2-nav, .co2-profil { display: none; }
 	.co2-burger { display: block; }
 	.co2-burger summary { display: grid; place-items: center; padding: 6px; }
+	.co2-burger .co2-menu a { display: block; }
 	.co2-hero { margin: 24px 0 0; justify-items: stretch; text-align: left; font-size: 14px; }
 	.co2-hero h1 { font-size: 36px; margin-bottom: 0; }
 	.co2-formulaire-trajet, .co2-dialogue .co2-formulaire-trajet { grid-template-columns: 1fr; padding: 10px; }
@@ -523,11 +524,13 @@ body { margin: 0; background: var(--encre); }
 	.co2-grille-resultats, .co2-grille-trajets, .co2-grille-compteur, .co2-grille-deux, .co2-grille-bilan, .co2-detail { grid-template-columns: 1fr; }
 	.co2-grille-bilan > *, .co2-bloc-progression { grid-column: auto !important; grid-row: auto !important; }
 	.co2-bloc-objectif { padding-right: 16px; }
-	.co2-anneau { position: static; justify-self: center; margin: 0 auto; }
+	.co2-anneau { position: static; align-self: center; margin: 0 auto; }
+	.co2-anneau svg, .co2-anneau strong { grid-area: 1 / 1; }
+	.co2-anneau strong { position: static; }
 	.co2-cartes-modes { grid-auto-flow: row; grid-template-columns: 1fr; gap: 8px; }
 	.co2-carte-mode { gap: 8px; padding: 10px 14px; }
 	.co2-carte-mode dt { margin-bottom: 2px; }
-	.co2-page-recommandation .co2-cartes-modes { margin-top: 40vh; }
+	.co2-page-recommandation .co2-cartes-modes { margin-top: clamp(56px, 12svh, 100px); }
 	.co2-page-carte .co2-panneau { margin-top: 42vh; }
 	.co2-controles-carte { top: 140px; bottom: auto !important; }
 	.co2-page-recommandation .co2-controles-carte { display: none; }
@@ -548,3 +551,94 @@ body { margin: 0; background: var(--encre); }
 
 /* Masquer l’encadré de recommandation sur la comparaison. */
 .co2-ecran-recommandation [data-reco] { display: none; }
+
+/* Modèle Gutenberg des cartes de Résultat comparé. */
+.co2-page-resultat .co2-modele-carte { display: none; }
+.co2-carte-gutenberg .co2-carte-titre h2,
+.co2-carte-gutenberg .co2-carte-titre p,
+.co2-carte-gutenberg .co2-mesure > p { margin-block: 0; }
+.co2-carte-gutenberg .co2-mesure > .co2-libelle { font-size: 13px; }
+.co2-carte-gutenberg .co2-mesure > .co2-valeur { font-size: 21px; font-weight: 700; }
+.co2-carte-gutenberg .co2-mesure > .co2-jauge { margin-block: 0; }
+.co2-carte-gutenberg .co2-carte-action { display: block; margin-top: auto; }
+.co2-carte-gutenberg .co2-carte-action .wp-block-button { display: block; }
+.co2-carte-gutenberg .co2-carte-action .wp-block-button__link { padding: 6px 12px; font-size: inherit; }
+.co2-resultats-gutenberg > .co2-carte-gutenberg { margin-block: 0; }
+.co2-resultats-gutenberg > .co2-resultats-attente { grid-column: 1 / -1; }
+
+/* Blocs natifs qui servent d’interface aux écrans calculés. */
+.co2-interface-native > *, .co2-interface-native .co2-bloc > *,
+.co2-interface-native .co2-geant > *, .co2-interface-native .co2-chiffre-mini > * { margin-block: 0; }
+.co2-interface-native .co2-geant { margin: 10px 0; }
+.co2-geant .co2-nombre-natif { font-size: clamp(48px, 6vw, 72px); line-height: 1; font-weight: 700; letter-spacing: -.02em; }
+.co2-geant-xl .co2-nombre-natif { font-size: clamp(72px, 10vw, 140px); }
+.co2-chiffre-mini .co2-nombre-natif { font-size: 22px; font-weight: 700; }
+.co2-chiffre-mini .co2-legende-native { font-size: 13px; }
+.co2-interface-native .co2-pilule-fonce:empty, .co2-bouton-natif:has(> [hidden]) { display: none; }
+.co2-interface-native .co2-barre > [data-barre] { display: block; height: 100%; width: 0; background: var(--vert); transition: width .6s ease; }
+.co2-bouton-natif > .wp-block-button__link { font-size: inherit; }
+.co2-bouton-onglet > .wp-block-button__link { font-size: 13px; }
+.co2-boutons-natifs.co2-etiquettes { gap: 8px; }
+.co2-boutons-natifs.co2-actions { gap: 10px; }
+.co2-boutons-natifs.co2-actions-fin { justify-content: flex-end; }
+.co2-boutons-natifs.co2-centre { justify-content: center; }
+.co2-entete-liste .co2-compte-natif { font-size: 14px; }
+
+.co2-chiffre .co2-detail-valeur { margin: 0; font-size: 22px; font-weight: 700; }
+.co2-chiffre .co2-detail-note { margin: 0; font-size: 13px; }
+
+/* Blocs natifs de Ma recommandation. */
+.co2-panneau-reco .co2-boutons-natifs .wp-block-buttons { align-items: flex-start; }
+.co2-panneau-reco .co2-actions-colonne.wp-block-buttons { flex-direction: column; align-items: flex-start; }
+.co2-reco-modifier .wp-block-button__link { background: #fff; color: var(--encre); border-color: #fff; }
+.co2-reco-enregistrer .wp-block-button__link { background: #9bb8ad; color: #fff; }
+.co2-controles-carte.wp-block-buttons { display: grid; gap: 12px; }
+.co2-cartes-modes > .co2-carte-mode-natif,
+.co2-carte-mode-natif > *, .co2-mode-entete > *, .co2-mode-mesure > * { margin-block: 0; }
+.co2-carte-mode-natif.co2-carte-combine:not([aria-pressed]),
+.co2-carte-mode-natif:not([aria-pressed]) .co2-badge-recommandation { display: none; }
+.co2-mode-entete { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+.co2-mode-entete .co2-badge-recommandation { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: var(--pilule); background: var(--vert); color: var(--encre); }
+.co2-mode-chiffres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.co2-mode-mesure .co2-mode-libelle { font-size: 12px; margin-bottom: 18px; }
+.co2-mode-mesure .co2-mode-valeur { font-size: clamp(18px, 2vw, 24px); font-weight: 700; white-space: nowrap; }
+@media (max-width: 780px) {
+  .co2-page-recommandation .co2-controles-carte.wp-block-buttons { display: none; }
+  .co2-mode-mesure .co2-mode-libelle { margin-bottom: 6px; }
+}
+
+/* Structure Gutenberg du questionnaire de mobilité. */
+.co2-qcm-natif:not(.co2-qcm-pret) > :not(.co2-qcm-etape) { display: none; }
+.co2-qcm-natif > *, .co2-qcm-natif .co2-qcm-question > *,
+.co2-qcm-natif .co2-qcm-resultat > * { margin-block: 0; }
+.co2-qcm-natif .co2-qcm-question { display: grid; gap: 20px; }
+.co2-qcm-natif .co2-qcm-nav.wp-block-buttons { justify-content: space-between; gap: 12px; }
+.co2-qcm-natif button:disabled { opacity: .6; cursor: default; }
+
+/* Une même liste Gutenberg alimente les menus ordinateur et mobile. */
+.co2-nav-native .wp-block-list { display: flex; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.co2-nav-native .wp-block-list > li { margin-block: 0; }
+.co2-nav-native a { display: block; }
+
+/* Fond vitré du formulaire d’inscription, repris sur les pages du pied de page. */
+:is(.co2-page-reseaux, .co2-page-faq, .co2-page-mentions) .co2-texte,
+.co2-page-faq .co2-accordeon details {
+	background: var(--verre);
+}
+
+/* Fond vitré des neuf fiches du Coach Eco IA. */
+:is(.page-id-273, .page-id-280, .page-id-282, .page-id-284, .page-id-286,
+    .page-id-288, .page-id-290, .page-id-292, .page-id-294) .co2-texte {
+	background: var(--verre);
+}
+
+/* Fond vitré commun pour la page de confidentialité définie dans WordPress. */
+body.privacy-policy .co2-texte {
+	background: var(--verre);
+}
+
+/* Commandes de la carte faites avec le bloc Boutons. */
+.co2-controles-carte.wp-block-buttons .wp-block-button__link { width: 44px; }
+
+/* Barre « Ma part » faite en blocs natifs : le remplissage est un paragraphe, pas un span. */
+.co2-barre-part > [data-barre] { display: block; height: 100%; margin: 0; border-radius: inherit; background: var(--vert); }
