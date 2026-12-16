@@ -593,6 +593,8 @@
 
 	ecrans.questions = () => {
 		const boite = $( '[data-qcm]' );
+		// Le questionnaire peut être fourni par l'extension Eco IA : rien à faire ici.
+		if ( ! boite ) return;
 		const reponses = stock.lire( 'co2mpare-reponses', {}, false );
 		let i = 0;
 
