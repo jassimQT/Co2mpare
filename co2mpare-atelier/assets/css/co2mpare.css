@@ -548,3 +548,12 @@ body { margin: 0; background: var(--encre); }
 
 /* Masquer l’encadré de recommandation sur la comparaison. */
 .co2-ecran-recommandation [data-reco] { display: none; }
+
+/* Contraste du champ Mode habituel (4,5:1) */
+.co2-formulaire-trajet .co2-champ-mode { background-color: rgba(248, 249, 246, .08); }
+
+/* Onglets actifs : texte foncé sur fond clair (contraste 4,5:1) */
+.co2-entete .co2-nav a[aria-current="page"], a.co2-pastille[aria-current="page"] { background-color: rgba(248, 249, 246, .94); color: var(--encre); }
+
+/* Animations : 400 ms maximum */
+.co2-jauge span, .co2-colonne span.co2-barre-verticale, .co2-barre span, .co2-anneau-valeur { transition-duration: .4s; }

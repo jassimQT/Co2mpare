@@ -97,7 +97,7 @@ function co2mpare_facteurs() {
 		return $memo;
 	}
 	// Valeurs de secours (ADEME, novembre 2026), utilisées si l’API ne répond pas.
-	$f    = array( 'voiture' => 110.6, 'velo' => 0, 'vae' => 2.2, 'tram' => 3.8, 'metro' => 4.2, 'bus' => 113.5, 'train' => 22.9, 'source' => 'valeurs ADEME enregistrées' );
+	$f    = array( 'voiture' => 176.9, 'velo' => 0, 'vae' => 2.2, 'tram' => 3.8, 'metro' => 4.2, 'bus' => 113.5, 'train' => 22.9, 'source' => 'valeurs ADEME enregistrées' );
 	$data = co2mpare_http_json( 'https://impactco2.fr/api/v1/transport?km=100&displayAll=1&ignoreRadiativeForcing=1', WEEK_IN_SECONDS );
 	if ( ! is_wp_error( $data ) && ! empty( $data['data'] ) ) {
 		$ids = array( 4 => 'voiture', 7 => 'velo', 8 => 'vae', 10 => 'tram', 11 => 'metro', 9 => 'bus', 15 => 'train' );
