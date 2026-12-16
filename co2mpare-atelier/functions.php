@@ -26,3 +26,18 @@ require_once __DIR__ . '/inc/pages.php';
 require_once __DIR__ . '/inc/chargement.php';
 
 require_once __DIR__ . '/atelier/edition.php';
+
+/* Titre de l'accueil et meta descriptions */
+add_filter( 'pre_get_document_title', function ( $titre ) {
+	return is_front_page() ? 'Co2mpare : compare tes trajets à Bruxelles' : $titre;
+}, 20 );
+add_action( 'wp_head', function () {
+	if ( is_front_page() ) {
+		$description = 'Compare la durée, le coût et le CO₂ de tes trajets à Bruxelles : voiture, vélo, transports en commun. Trouve une option qui te convient en quelques secondes.';
+	} elseif ( is_page( 'questions' ) ) {
+		$description = 'Réponds à trois questions sur ton trajet habituel et reçois trois idées pour te déplacer autrement, choisies avec l’aide d’une IA.';
+	} else {
+		return;
+	}
+	echo '<meta name="description" content="' . esc_attr( $description ) . '">' . "\n";
+}, 1 );
